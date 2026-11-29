@@ -1,0 +1,20 @@
+{
+  "name": "app-store-review-prep",
+  "version": "1.0.0",
+  "description": "iOS App Store submission prep for hybrid apps with in-app purchases: reviewer rules that cause most rejections, build and upload checks, IAP states in App Store Connect, review notes and rejection handling.",
+  "author": {
+    "name": "Felix Mayer",
+    "url": "https://github.com/SanHolon"
+  },
+  "homepage": "https://github.com/SanHolon/ship-safe-skills",
+  "repository": "https://github.com/SanHolon/ship-safe-skills",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "app-store",
+    "capacitor",
+    "in-app-purchase",
+    "release",
+    "review"
+  ]
+}

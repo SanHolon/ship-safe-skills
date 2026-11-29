@@ -1,0 +1,60 @@
+{
+  "$comment": "Config for scripts/probe.mjs. Copy to your repo (for example scripts/security/probe.config.json) and adapt. $ME, $OTHER, $UUID, $NOW and $STAMP are replaced at run time.",
+
+  "allowedProjectRefs": ["your-staging-project-ref"],
+  "allowedApiHosts": [],
+  "baseUrl": "http://localhost:3100",
+  "sections": "db,api,web",
+
+  "tables": [
+    { "name": "profiles", "ownerColumn": "id" },
+    "todos",
+    "notes",
+    { "name": "group_members", "ownerColumn": null },
+    "purchases",
+    "credit_ledger"
+  ],
+
+  "serverOnlyTables": [
+    { "table": "credit_ledger", "insert": { "user_id": "$ME", "amount": 1, "reason": "$STAMP" }, "ownerColumn": "user_id" },
+    { "table": "purchases", "insert": { "user_id": "$ME", "sku": "$STAMP", "transaction_id": "$STAMP" }, "ownerColumn": "user_id" },
+    { "table": "app_config", "insert": { "key": "$STAMP", "value": {} } }
+  ],
+
+  "ownerTables": [
+    { "table": "todos", "ownerColumn": "user_id", "insert": { "title": "$STAMP" } },
+    { "table": "notes", "ownerColumn": "user_id", "insert": { "title": "$STAMP" } }
+  ],
+
+  "protectedColumns": [
+    { "table": "profiles", "idColumn": "id", "column": "subscription_tier", "value": "premium" },
+    { "table": "profiles", "idColumn": "id", "column": "is_admin", "value": true },
+    { "table": "profiles", "idColumn": "id", "column": "created_at", "value": "$NOW" }
+  ],
+
+  "deniedRpcs": [
+    { "name": "grant_credits", "args": { "p_user_id": "$ME", "p_amount": 1 } },
+    { "name": "record_purchase", "args": { "p_transaction_id": "$STAMP" } },
+    "refresh_analytics"
+  ],
+
+  "userScopedRpcs": [
+    { "name": "spend_credits", "userParam": "p_user_id", "args": { "p_amount": 1 } }
+  ],
+
+  "privateBuckets": ["user-uploads"],
+
+  "apiDir": "../../src/app/api",
+  "publicRoutes": {
+    "/api/health": [200],
+    "/api/webhooks/stripe": [400]
+  },
+  "cronPrefix": "/api/cron/",
+
+  "webCheckPath": "/sign-in",
+  "corsProbePath": "/api/health",
+  "allowedOrigins": ["capacitor://localhost"],
+  "ownHosts": ["www.example.com", "example.com"],
+  "redirectProbes": ["/auth/callback?next=$TARGET", "/sign-in?redirect=$TARGET"],
+  "extraForbiddenPaths": ["/sentry.server.config.ts"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "privacy-by-design-audit",
+  "version": "1.0.0",
+  "description": "Privacy by Design and by Default audit (GDPR Art. 25) against Cavoukian's 7 principles, the GDPR, EU AI Act transparency duties and OWASP basics, with a prioritised report and guarded fixes.",
+  "author": {
+    "name": "Felix Mayer",
+    "url": "https://github.com/SanHolon"
+  },
+  "homepage": "https://github.com/SanHolon/ship-safe-skills",
+  "repository": "https://github.com/SanHolon/ship-safe-skills",
+  "license": "MIT",
+  "keywords": [
+    "gdpr",
+    "privacy",
+    "dsgvo",
+    "ai-act",
+    "owasp",
+    "compliance",
+    "audit"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "ship-safe",
+  "owner": {
+    "name": "Felix Mayer"
+  },
+  "metadata": {
+    "description": "Claude Code skills for shipping Supabase, Next.js and Capacitor apps safely: security and privacy audits, verified bug fixing, release testing and App Store review prep.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "supabase-security-audit",
+      "source": "./plugins/supabase-security-audit",
+      "description": "Read-only security audit for Supabase apps: live catalog review of RLS, grants, SECURITY DEFINER functions and triggers, independent verification of findings, and a live probe that tries writes the database must refuse.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Felix Mayer",
+        "url": "https://github.com/SanHolon"
+      },
+      "license": "MIT",
+      "category": "security",
+      "keywords": [
+        "supabase",
+        "postgres",
+        "rls",
+        "security",
+        "audit",
+        "nextjs",
+        "capacitor"
+      ],
+      "homepage": "https://github.com/SanHolon/ship-safe-skills/tree/main/plugins/supabase-security-audit"
+    },
+    {
+      "name": "privacy-by-design-audit",
+      "source": "./plugins/privacy-by-design-audit",
+      "description": "Privacy by Design and by Default audit (GDPR Art. 25) against Cavoukian's 7 principles, the GDPR, EU AI Act transparency duties and OWASP basics, with a prioritised report and guarded fixes.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Felix Mayer",
+        "url": "https://github.com/SanHolon"
+      },
+      "license": "MIT",
+      "category": "security",
+      "keywords": [
+        "gdpr",
+        "privacy",
+        "dsgvo",
+        "ai-act",
+        "owasp",
+        "compliance",
+        "audit"
+      ],
+      "homepage": "https://github.com/SanHolon/ship-safe-skills/tree/main/plugins/privacy-by-design-audit"
+    },
+    {
+      "name": "verified-bugfix-loop",
+      "source": "./plugins/verified-bugfix-loop",
+      "description": "Evidence-first bug fixing: reproduce, locate, fix minimally, and let an independent verifier agent without edit rights confirm red to green. Includes /fixbug and a CORS repro script for hybrid apps.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Felix Mayer",
+        "url": "https://github.com/SanHolon"
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "debugging",
+        "bugfix",
+        "verification",
+        "subagent",
+        "cors",
+        "capacitor"
+      ],
+      "homepage": "https://github.com/SanHolon/ship-safe-skills/tree/main/plugins/verified-bugfix-loop"
+    },
+    {
+      "name": "release-test-orchestrator",
+      "source": "./plugins/release-test-orchestrator",
+      "description": "Release test built around a feature manifest: a guard test blocks pages without e2e tests, each feature runs isolated on a fresh server, a residue check proves cleanup, and production is refused.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Felix Mayer",
+        "url": "https://github.com/SanHolon"
+      },
+      "license": "MIT",
+      "category": "testing",
+      "keywords": [
+        "testing",
+        "e2e",
+        "playwright",
+        "nextjs",
+        "release",
+        "supabase"
+      ],
+      "homepage": "https://github.com/SanHolon/ship-safe-skills/tree/main/plugins/release-test-orchestrator"
+    },
+    {
+      "name": "app-store-review-prep",
+      "source": "./plugins/app-store-review-prep",
+      "description": "iOS App Store submission prep for hybrid apps with in-app purchases: reviewer rules that cause most rejections, build and upload checks, IAP states in App Store Connect, review notes and rejection handling.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Felix Mayer",
+        "url": "https://github.com/SanHolon"
+      },
+      "license": "MIT",
+      "category": "deployment",
+      "keywords": [
+        "ios",
+        "app-store",
+        "capacitor",
+        "in-app-purchase",
+        "release",
+        "review"
+      ],
+      "homepage": "https://github.com/SanHolon/ship-safe-skills/tree/main/plugins/app-store-review-prep"
+    }
+  ]
+}

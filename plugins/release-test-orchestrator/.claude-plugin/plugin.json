@@ -1,0 +1,20 @@
+{
+  "name": "release-test-orchestrator",
+  "version": "1.0.0",
+  "description": "Release test built around a feature manifest: a guard test blocks pages without e2e tests, each feature runs isolated on a fresh server, a residue check proves cleanup, and production is refused.",
+  "author": {
+    "name": "Felix Mayer",
+    "url": "https://github.com/SanHolon"
+  },
+  "homepage": "https://github.com/SanHolon/ship-safe-skills",
+  "repository": "https://github.com/SanHolon/ship-safe-skills",
+  "license": "MIT",
+  "keywords": [
+    "testing",
+    "e2e",
+    "playwright",
+    "nextjs",
+    "release",
+    "supabase"
+  ]
+}

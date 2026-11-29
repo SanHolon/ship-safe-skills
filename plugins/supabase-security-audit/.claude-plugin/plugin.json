@@ -1,0 +1,21 @@
+{
+  "name": "supabase-security-audit",
+  "version": "1.0.0",
+  "description": "Read-only security audit for Supabase apps: live catalog review of RLS, grants, SECURITY DEFINER functions and triggers, independent verification of findings, and a live probe that tries writes the database must refuse.",
+  "author": {
+    "name": "Felix Mayer",
+    "url": "https://github.com/SanHolon"
+  },
+  "homepage": "https://github.com/SanHolon/ship-safe-skills",
+  "repository": "https://github.com/SanHolon/ship-safe-skills",
+  "license": "MIT",
+  "keywords": [
+    "supabase",
+    "postgres",
+    "rls",
+    "security",
+    "audit",
+    "nextjs",
+    "capacitor"
+  ]
+}

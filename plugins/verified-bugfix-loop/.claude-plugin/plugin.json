@@ -1,0 +1,20 @@
+{
+  "name": "verified-bugfix-loop",
+  "version": "1.0.0",
+  "description": "Evidence-first bug fixing: reproduce, locate, fix minimally, and let an independent verifier agent without edit rights confirm red to green. Includes /fixbug and a CORS repro script for hybrid apps.",
+  "author": {
+    "name": "Felix Mayer",
+    "url": "https://github.com/SanHolon"
+  },
+  "homepage": "https://github.com/SanHolon/ship-safe-skills",
+  "repository": "https://github.com/SanHolon/ship-safe-skills",
+  "license": "MIT",
+  "keywords": [
+    "debugging",
+    "bugfix",
+    "verification",
+    "subagent",
+    "cors",
+    "capacitor"
+  ]
+}
